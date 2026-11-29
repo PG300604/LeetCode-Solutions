@@ -54,7 +54,7 @@ LeetCode-Solutions/
 |   +-- 0022-generate-parentheses/
 |   +-- 0026-remove-duplicates/
 |   +-- 0027-remove-elements/
-|   +-- ... (144 problem packages)
+|   +-- ... (145 problem packages)
 +-- scripts/
 |   +-- update_readme.py
 +-- README.md
@@ -183,6 +183,7 @@ class Solution {
 | 1768 | [Merge Strings Alternately](problems/1768-merge-strings-alternately) | `1` | 🟢 Easy |
 | 1882 | [Process Tasks Using Servers](problems/1882-process-tasks-using-servers) | `2` | 🟡 Medium |
 | 1929 | [Concatenation of Array](problems/1929-concatenation-of-array) | `1` | 🟢 Easy |
+| 2076 | [Process Restricted Friend Requests](problems/2076-process-restricted-friend-requests) | `1` | 🔴 Hard |
 | 2089 | [Find Target Indices After Sorting Array](problems/2089-find-target-indices-after-sorting-array) | `1` | 🟢 Easy |
 | 2124 | [Check if All A's Appears Before All B's](problems/2124-check-if-all-as-appears-before-all-bs) | `1` | 🟢 Easy |
 | 2215 | [Find the Difference of Two Arrays](problems/2215-find-the-difference-of-two-arrays) | `1` | 🟢 Easy |
@@ -254,7 +255,7 @@ class Solution {
 
 <!-- PROGRESS_START -->
 ```
-[###################-]  144 / 150 solved
+[###################-]  145 / 150 solved
 ```
 <!-- PROGRESS_END -->
 
