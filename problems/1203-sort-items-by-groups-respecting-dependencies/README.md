@@ -13,3 +13,4 @@ Link to LeetCode: [Sort Items by Groups Respecting Dependencies](https://leetcod
 | Date | Solution | Language | Runtime | Memory |
 | :--- | :--- | :--- | :--- | :--- |
 | 2026-12-03 | [Solution_2026-12-03.java](./Solution_2026-12-03.java) | java | 33 ms (beats 54.19%) | 73.2 MB (beats 38.06%) |
+| 2026-12-03 | [Solution_2026-12-03_150011.java](./Solution_2026-12-03_150011.java) | java | 20 ms (beats 100.00%) | 63.6 MB (beats 99.78%) |
