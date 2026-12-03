@@ -167,7 +167,7 @@ class Solution {
 | 1081 | [Smallest Subsequence of Distinct Characters](problems/1081-smallest-subsequence-of-distinct-characters) | `1` | 🟡 Medium |
 | 1201 | [Ugly Number III](problems/1201-ugly-number-iii) | `1` | 🟡 Medium |
 | 1202 | [Smallest String With Swaps](problems/1202-smallest-string-with-swaps) | `2` | 🟡 Medium |
-| 1203 | [Sort Items by Groups Respecting Dependencies](problems/1203-sort-items-by-groups-respecting-dependencies) | `1` | 🔴 Hard |
+| 1203 | [Sort Items by Groups Respecting Dependencies](problems/1203-sort-items-by-groups-respecting-dependencies) | `2` | 🔴 Hard |
 | 1207 | [Unique Number of Occurrences](problems/1207-unique-number-of-occurrences) | `1` | 🟢 Easy |
 | 1254 | [Number of Closed Islands](problems/1254-number-of-closed-islands) | `1` | 🟡 Medium |
 | 1267 | [Count Servers that Communicate](problems/1267-count-servers-that-communicate) | `1` | 🟡 Medium |
