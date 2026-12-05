@@ -54,7 +54,7 @@ LeetCode-Solutions/
 |   +-- 0022-generate-parentheses/
 |   +-- 0026-remove-duplicates/
 |   +-- 0027-remove-elements/
-|   +-- ... (149 problem packages)
+|   +-- ... (150 problem packages)
 +-- scripts/
 |   +-- update_readme.py
 +-- README.md
@@ -214,6 +214,7 @@ class Solution {
 | 3420 | [Count Non-Decreasing Subarrays After K Operations](problems/3420-count-non-decreasing-subarrays-after-k-operations) | `1` | 🔴 Hard |
 | 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](problems/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) | `1` | 🔴 Hard |
 | 3551 | [Minimum Swaps to Sort by Digit Sum](problems/3551-minimum-swaps-to-sort-by-digit-sum) | `1` | 🟡 Medium |
+| 3561 | [Resulting String After Adjacent Removals](problems/3561-resulting-string-after-adjacent-removals) | `1` | 🟡 Medium |
 | 3619 | [Count Islands With Total Value Divisible by K](problems/3619-count-islands-with-total-value-divisible-by-k) | `1` | 🟡 Medium |
 | 3644 | [Maximum K to Sort a Permutation](problems/3644-maximum-k-to-sort-a-permutation) | `1` | 🟡 Medium |
 | 3665 | [Twisted Mirror Path Count](problems/3665-twisted-mirror-path-count) | `1` | 🟡 Medium |
@@ -259,7 +260,7 @@ class Solution {
 
 <!-- PROGRESS_START -->
 ```
-[###################-]  149 / 150 solved
+[####################]  150 / 150 solved
 ```
 <!-- PROGRESS_END -->
 
