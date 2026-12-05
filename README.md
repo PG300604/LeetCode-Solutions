@@ -54,7 +54,7 @@ LeetCode-Solutions/
 |   +-- 0022-generate-parentheses/
 |   +-- 0026-remove-duplicates/
 |   +-- 0027-remove-elements/
-|   +-- ... (150 problem packages)
+|   +-- ... (151 problem packages)
 +-- scripts/
 |   +-- update_readme.py
 +-- README.md
@@ -228,6 +228,7 @@ class Solution {
 | 3841 | [Palindromic Path Queries in a Tree](problems/3841-palindromic-path-queries-in-a-tree) | `1` | 🔴 Hard |
 | 3863 | [Minimum Operations to Sort a String](problems/3863-minimum-operations-to-sort-a-string) | `1` | 🟡 Medium |
 | 3882 | [Minimum XOR Path in a Grid](problems/3882-minimum-xor-path-in-a-grid) | `1` | 🟡 Medium |
+| 3884 | [First Matching Character From Both Ends](problems/3884-first-matching-character-from-both-ends) | `1` | 🟢 Easy |
 | 3886 | [Sum of Sortable Integers](problems/3886-sum-of-sortable-integers) | `1` | 🔴 Hard |
 | 3934 | [Smallest Unique Subarray](problems/3934-smallest-unique-subarray) | `1` | 🔴 Hard |
 | 3942 | [Minimum Operations to Sort a Permutation](problems/3942-minimum-operations-to-sort-a-permutation) | `1` | 🟡 Medium |
@@ -260,7 +261,7 @@ class Solution {
 
 <!-- PROGRESS_START -->
 ```
-[####################]  150 / 150 solved
+[####################]  151 / 150 solved
 ```
 <!-- PROGRESS_END -->
 
