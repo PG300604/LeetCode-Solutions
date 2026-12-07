@@ -190,7 +190,7 @@ class Solution {
 | 2076 | [Process Restricted Friend Requests](problems/2076-process-restricted-friend-requests) | `2` | 🔴 Hard |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](problems/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) | `1` | 🟡 Medium |
 | 2089 | [Find Target Indices After Sorting Array](problems/2089-find-target-indices-after-sorting-array) | `1` | 🟢 Easy |
-| 2097 | [Valid Arrangement of Pairs](problems/2097-valid-arrangement-of-pairs) | `1` | 🔴 Hard |
+| 2097 | [Valid Arrangement of Pairs](problems/2097-valid-arrangement-of-pairs) | `2` | 🔴 Hard |
 | 2124 | [Check if All A's Appears Before All B's](problems/2124-check-if-all-as-appears-before-all-bs) | `1` | 🟢 Easy |
 | 2215 | [Find the Difference of Two Arrays](problems/2215-find-the-difference-of-two-arrays) | `1` | 🟢 Easy |
 | 2235 | [Add Two Integers](problems/2235-add-two-integers) | `1` | 🟢 Easy |
