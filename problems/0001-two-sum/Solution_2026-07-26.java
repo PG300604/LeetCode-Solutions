@@ -20,6 +20,6 @@ class Solution {
             }
         }
 
-        return new int[]{}; // Moved outside the loop
+        return new int[]{}; // Moved outside the loop.
     }
 }
