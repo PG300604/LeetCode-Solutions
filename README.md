@@ -54,7 +54,7 @@ LeetCode-Solutions/
 |   +-- 0022-generate-parentheses/
 |   +-- 0026-remove-duplicates/
 |   +-- 0027-remove-elements/
-|   +-- ... (151 problem packages)
+|   +-- ... (152 problem packages)
 +-- scripts/
 |   +-- update_readme.py
 +-- README.md
@@ -188,6 +188,7 @@ class Solution {
 | 1882 | [Process Tasks Using Servers](problems/1882-process-tasks-using-servers) | `2` | 🟡 Medium |
 | 1929 | [Concatenation of Array](problems/1929-concatenation-of-array) | `1` | 🟢 Easy |
 | 2076 | [Process Restricted Friend Requests](problems/2076-process-restricted-friend-requests) | `2` | 🔴 Hard |
+| 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](problems/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) | `1` | 🟡 Medium |
 | 2089 | [Find Target Indices After Sorting Array](problems/2089-find-target-indices-after-sorting-array) | `1` | 🟢 Easy |
 | 2124 | [Check if All A's Appears Before All B's](problems/2124-check-if-all-as-appears-before-all-bs) | `1` | 🟢 Easy |
 | 2215 | [Find the Difference of Two Arrays](problems/2215-find-the-difference-of-two-arrays) | `1` | 🟢 Easy |
@@ -261,7 +262,7 @@ class Solution {
 
 <!-- PROGRESS_START -->
 ```
-[####################]  151 / 150 solved
+[####################]  152 / 150 solved
 ```
 <!-- PROGRESS_END -->
 
