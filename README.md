@@ -54,7 +54,7 @@ LeetCode-Solutions/
 |   +-- 0022-generate-parentheses/
 |   +-- 0026-remove-duplicates/
 |   +-- 0027-remove-elements/
-|   +-- ... (155 problem packages)
+|   +-- ... (156 problem packages)
 +-- scripts/
 |   +-- update_readme.py
 +-- README.md
@@ -196,6 +196,7 @@ class Solution {
 | 2235 | [Add Two Integers](problems/2235-add-two-integers) | `1` | 🟢 Easy |
 | 2243 | [Calculate Digit Sum of a String](problems/2243-calculate-digit-sum-of-a-string) | `1` | 🟢 Easy |
 | 2256 | [Minimum Average Difference](problems/2256-minimum-average-difference) | `1` | 🟡 Medium |
+| 2295 | [Replace Elements in an Array](problems/2295-replace-elements-in-an-array) | `1` | 🟡 Medium |
 | 2301 | [Match Substring After Replacement](problems/2301-match-substring-after-replacement) | `1` | 🔴 Hard |
 | 2333 | [Minimum Sum of Squared Difference](problems/2333-minimum-sum-of-squared-difference) | `1` | 🟡 Medium |
 | 2352 | [Equal Row and Column Pairs](problems/2352-equal-row-and-column-pairs) | `1` | 🟡 Medium |
@@ -265,7 +266,7 @@ class Solution {
 
 <!-- PROGRESS_START -->
 ```
-[####################]  155 / 150 solved
+[####################]  156 / 150 solved
 ```
 <!-- PROGRESS_END -->
 
