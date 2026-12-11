@@ -54,7 +54,7 @@ LeetCode-Solutions/
 |   +-- 0022-generate-parentheses/
 |   +-- 0026-remove-duplicates/
 |   +-- 0027-remove-elements/
-|   +-- ... (156 problem packages)
+|   +-- ... (157 problem packages)
 +-- scripts/
 |   +-- update_readme.py
 +-- README.md
@@ -241,6 +241,7 @@ class Solution {
 | 3947 | [Maximum Number of Items From Sale II](problems/3947-maximum-number-of-items-from-sale-ii) | `1` | 🟡 Medium |
 | 3963 | [Create Grid With Exactly One Path](problems/3963-create-grid-with-exactly-one-path) | `1` | 🟢 Easy |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](problems/3970-shortest-path-with-at-most-k-consecutive-identical-characters) | `1` | 🟡 Medium |
+| 3983 | [Subsequence After One Replacement](problems/3983-subsequence-after-one-replacement) | `1` | 🟡 Medium |
 | 4043 | [Count Rotations With Exactly K Equal Adjacent Pairs](problems/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) | `1` | 🟢 Easy |
 | 4044 | [Count Good Cyclic Rotations](problems/4044-count-good-cyclic-rotations) | `1` | 🟡 Medium |
 | 4048 | [Count Values With Equally Spaced Occurrences I](problems/4048-count-values-with-equally-spaced-occurrences-i) | `1` | 🟢 Easy |
@@ -266,7 +267,7 @@ class Solution {
 
 <!-- PROGRESS_START -->
 ```
-[####################]  156 / 150 solved
+[####################]  157 / 150 solved
 ```
 <!-- PROGRESS_END -->
 
