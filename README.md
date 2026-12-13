@@ -54,7 +54,7 @@ LeetCode-Solutions/
 |   +-- 0022-generate-parentheses/
 |   +-- 0026-remove-duplicates/
 |   +-- 0027-remove-elements/
-|   +-- ... (158 problem packages)
+|   +-- ... (159 problem packages)
 +-- scripts/
 |   +-- update_readme.py
 +-- README.md
@@ -185,6 +185,7 @@ class Solution {
 | 1679 | [Max Number of K-Sum Pairs](problems/1679-max-number-of-k-sum-pairs) | `1` | 🟡 Medium |
 | 1748 | [Sum of Unique Elements](problems/1748-sum-of-unique-elements) | `1` | 🟢 Easy |
 | 1768 | [Merge Strings Alternately](problems/1768-merge-strings-alternately) | `1` | 🟢 Easy |
+| 1844 | [Replace All Digits with Characters](problems/1844-replace-all-digits-with-characters) | `1` | 🟢 Easy |
 | 1882 | [Process Tasks Using Servers](problems/1882-process-tasks-using-servers) | `2` | 🟡 Medium |
 | 1929 | [Concatenation of Array](problems/1929-concatenation-of-array) | `1` | 🟢 Easy |
 | 2076 | [Process Restricted Friend Requests](problems/2076-process-restricted-friend-requests) | `2` | 🔴 Hard |
@@ -268,7 +269,7 @@ class Solution {
 
 <!-- PROGRESS_START -->
 ```
-[#####################]  158 / 150 solved
+[#####################]  159 / 150 solved
 ```
 <!-- PROGRESS_END -->
 
