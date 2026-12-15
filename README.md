@@ -54,7 +54,7 @@ LeetCode-Solutions/
 |   +-- 0022-generate-parentheses/
 |   +-- 0026-remove-duplicates/
 |   +-- 0027-remove-elements/
-|   +-- ... (159 problem packages)
+|   +-- ... (160 problem packages)
 +-- scripts/
 |   +-- update_readme.py
 +-- README.md
@@ -190,6 +190,7 @@ class Solution {
 | 1929 | [Concatenation of Array](problems/1929-concatenation-of-array) | `1` | 🟢 Easy |
 | 2076 | [Process Restricted Friend Requests](problems/2076-process-restricted-friend-requests) | `2` | 🔴 Hard |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](problems/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) | `1` | 🟡 Medium |
+| 2088 | [Count Fertile Pyramids in a Land](problems/2088-count-fertile-pyramids-in-a-land) | `1` | 🔴 Hard |
 | 2089 | [Find Target Indices After Sorting Array](problems/2089-find-target-indices-after-sorting-array) | `1` | 🟢 Easy |
 | 2097 | [Valid Arrangement of Pairs](problems/2097-valid-arrangement-of-pairs) | `2` | 🔴 Hard |
 | 2124 | [Check if All A's Appears Before All B's](problems/2124-check-if-all-as-appears-before-all-bs) | `1` | 🟢 Easy |
@@ -269,7 +270,7 @@ class Solution {
 
 <!-- PROGRESS_START -->
 ```
-[#####################]  159 / 150 solved
+[#####################]  160 / 150 solved
 ```
 <!-- PROGRESS_END -->
 
