@@ -54,7 +54,7 @@ LeetCode-Solutions/
 |   +-- 0022-generate-parentheses/
 |   +-- 0026-remove-duplicates/
 |   +-- 0027-remove-elements/
-|   +-- ... (160 problem packages)
+|   +-- ... (161 problem packages)
 +-- scripts/
 |   +-- update_readme.py
 +-- README.md
@@ -188,6 +188,7 @@ class Solution {
 | 1844 | [Replace All Digits with Characters](problems/1844-replace-all-digits-with-characters) | `1` | 🟢 Easy |
 | 1882 | [Process Tasks Using Servers](problems/1882-process-tasks-using-servers) | `2` | 🟡 Medium |
 | 1929 | [Concatenation of Array](problems/1929-concatenation-of-array) | `1` | 🟢 Easy |
+| 1992 | [Find All Groups of Farmland](problems/1992-find-all-groups-of-farmland) | `1` | 🟡 Medium |
 | 2076 | [Process Restricted Friend Requests](problems/2076-process-restricted-friend-requests) | `2` | 🔴 Hard |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](problems/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) | `1` | 🟡 Medium |
 | 2088 | [Count Fertile Pyramids in a Land](problems/2088-count-fertile-pyramids-in-a-land) | `1` | 🔴 Hard |
@@ -270,7 +271,7 @@ class Solution {
 
 <!-- PROGRESS_START -->
 ```
-[#####################]  160 / 150 solved
+[#####################]  161 / 150 solved
 ```
 <!-- PROGRESS_END -->
 
