@@ -54,7 +54,7 @@ LeetCode-Solutions/
 |   +-- 0022-generate-parentheses/
 |   +-- 0026-remove-duplicates/
 |   +-- 0027-remove-elements/
-|   +-- ... (161 problem packages)
+|   +-- ... (162 problem packages)
 +-- scripts/
 |   +-- update_readme.py
 +-- README.md
@@ -233,6 +233,7 @@ class Solution {
 | 3731 | [Find Missing Elements](problems/3731-find-missing-elements) | `1` | 🟢 Easy |
 | 3732 | [Maximum Product of Three Elements After One Replacement](problems/3732-maximum-product-of-three-elements-after-one-replacement) | `1` | 🟡 Medium |
 | 3736 | [Minimum Moves to Equal Array Elements III](problems/3736-minimum-moves-to-equal-array-elements-iii) | `1` | 🟢 Easy |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](problems/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) | `1` | 🟡 Medium |
 | 3789 | [Minimum Cost to Acquire Required Items](problems/3789-minimum-cost-to-acquire-required-items) | `2` | 🟡 Medium |
 | 3841 | [Palindromic Path Queries in a Tree](problems/3841-palindromic-path-queries-in-a-tree) | `1` | 🔴 Hard |
 | 3863 | [Minimum Operations to Sort a String](problems/3863-minimum-operations-to-sort-a-string) | `1` | 🟡 Medium |
@@ -271,7 +272,7 @@ class Solution {
 
 <!-- PROGRESS_START -->
 ```
-[#####################]  161 / 150 solved
+[#####################]  162 / 150 solved
 ```
 <!-- PROGRESS_END -->
 
